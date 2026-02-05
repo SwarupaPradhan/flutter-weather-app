@@ -15,11 +15,10 @@ information for a selected location using a weather API.
 - Weather API (OpenWeatherMap or similar)
 
 ## 📸 Screenshots
-<!-- Add screenshots after pushing images to GitHub -->
-<!-- Example:
-![Home Screen](screenshots/home.png)
-![City Search](screenshots/search.png)
--->
+
+[Home Screen](screenshots/home.png)
+[City Search](screenshots/search.png)
+
 
 ## 🚀 Getting Started
 
